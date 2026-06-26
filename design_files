@@ -1,0 +1,19 @@
+#!/bin/bash
+
+# list of design files to be compiled
+
+ver_files=("../../source/alu.v"
+	   "../../source/alucontrol.v"
+	   "../../source/controller.v"
+	   "../../source/datapath.v"
+	   "../../source/flop.v"
+	   "../../source/flopen.v"
+	   "../../source/flopenr.v"
+	   "../../source/mips.v"
+	   "../../source/mux2.v"
+	   "../../source/mux4.v"
+	   "../../source/mux23.v"
+	   "../../source/ram.v"
+	   "../../source/regfile.v"
+	   "../../source/zerodetect.v"
+	   "../testbench/tb_mips.v")	
